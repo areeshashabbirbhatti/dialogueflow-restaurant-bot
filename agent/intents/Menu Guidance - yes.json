@@ -1,0 +1,99 @@
+{
+  "id": "1860fbf3-2057-4c08-bb11-fa2d5772949f",
+  "parentId": "0ce95d0d-5980-4d88-97dd-c23409df3cef",
+  "rootParentId": "0ce95d0d-5980-4d88-97dd-c23409df3cef",
+  "name": "Menu Guidance - yes",
+  "auto": true,
+  "contexts": [],
+  "responses": [
+    {
+      "resetContexts": false,
+      "action": "",
+      "affectedContexts": [
+        {
+          "name": "menuguidance-yes-followup",
+          "lifespan": 2
+        },
+        {
+          "name": "tablereservation-followup",
+          "lifespan": 5
+        }
+      ],
+      "parameters": [
+        {
+          "id": "067c5b23-1fcf-4dfc-ba43-860e9e98bc8d",
+          "name": "cuisine",
+          "required": false,
+          "dataType": "@cuisine",
+          "value": "#menuguidance-followup.cuisine",
+          "defaultValue": "",
+          "isList": false,
+          "prompts": [],
+          "promptMessages": [],
+          "noMatchPromptMessages": [],
+          "noInputPromptMessages": [],
+          "outputDialogContexts": []
+        },
+        {
+          "id": "8e5e1e4a-2bdb-43d9-a911-6282e5421016",
+          "name": "guests",
+          "required": true,
+          "dataType": "@sys.number",
+          "value": "$guests",
+          "defaultValue": "",
+          "isList": false,
+          "prompts": [
+            {
+              "lang": "en",
+              "value": "How many guests?"
+            }
+          ],
+          "promptMessages": [],
+          "noMatchPromptMessages": [],
+          "noInputPromptMessages": [],
+          "outputDialogContexts": []
+        },
+        {
+          "id": "c0a79450-5157-4ef4-b18f-76e1cd9a7b41",
+          "name": "date-time",
+          "required": true,
+          "dataType": "@sys.date-time",
+          "value": "$date-time",
+          "defaultValue": "",
+          "isList": false,
+          "prompts": [
+            {
+              "lang": "en",
+              "value": "What date and time would you like?"
+            }
+          ],
+          "promptMessages": [],
+          "noMatchPromptMessages": [],
+          "noInputPromptMessages": [],
+          "outputDialogContexts": []
+        }
+      ],
+      "messages": [
+        {
+          "type": "0",
+          "title": "",
+          "textToSpeech": "",
+          "lang": "en",
+          "speech": [
+            "Great, a table for $guests on $date-time.original. Please share your name and phone number."
+          ],
+          "condition": ""
+        }
+      ],
+      "speech": []
+    }
+  ],
+  "priority": 500000,
+  "webhookUsed": false,
+  "webhookForSlotFilling": false,
+  "fallbackIntent": false,
+  "events": [],
+  "conditionalResponses": [],
+  "condition": "",
+  "conditionalFollowupEvents": []
+}

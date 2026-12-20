@@ -1,0 +1,54 @@
+[
+  {
+    "id": "3bcc0c49-809a-436e-b613-5e7375f5c3ba",
+    "data": [
+      {
+        "text": "Do you deliver?",
+        "userDefined": false
+      }
+    ],
+    "isTemplate": false,
+    "count": 0,
+    "lang": "en",
+    "updated": 0
+  },
+  {
+    "id": "1697c4ed-ffff-47d8-ac55-2bddd1983a8e",
+    "data": [
+      {
+        "text": "Home delivery",
+        "userDefined": false
+      }
+    ],
+    "isTemplate": false,
+    "count": 0,
+    "lang": "en",
+    "updated": 0
+  },
+  {
+    "id": "af1f71a7-8709-4ec6-91b6-bc438880042b",
+    "data": [
+      {
+        "text": "How long does delivery take?",
+        "userDefined": false
+      }
+    ],
+    "isTemplate": false,
+    "count": 0,
+    "lang": "en",
+    "updated": 0
+  },
+  {
+    "id": "4c8fe529-d551-4b11-96c5-53ae60d837f8",
+    "data": [
+      {
+        "text": "Do you have takeaway?",
+        "userDefined": false
+      }
+    ],
+    "isTemplate": false,
+    "count": 0,
+    "lang": "en",
+    "updated": 0
+  }
+]

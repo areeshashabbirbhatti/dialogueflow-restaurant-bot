@@ -1,0 +1,54 @@
+[
+  {
+    "value": "Pizza",
+    "synonyms": [
+      "pizza",
+      "cheese pizza",
+      "italian"
+    ]
+  },
+  {
+    "value": "Burger",
+    "synonyms": [
+      "burger",
+      "zinger",
+      "fast food"
+    ]
+  },
+  {
+    "value": "BBQ",
+    "synonyms": [
+      "bbq",
+      "tikka",
+      "kebab",
+      "grill"
+    ]
+  },
+  {
+    "value": "Desi",
+    "synonyms": [
+      "desi",
+      "biryani",
+      "karahi",
+      "curry"
+    ]
+  },
+  {
+    "value": "Dessert",
+    "synonyms": [
+      "dessert",
+      "ice cream",
+      "cake",
+      "sweet"
+    ]
+  },
+  {
+    "value": "Drinks",
+    "synonyms": [
+      "drinks",
+      "juice",
+      "shake",
+      "coffee"
+    ]
+  }
+]

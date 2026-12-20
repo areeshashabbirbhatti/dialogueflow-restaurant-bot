@@ -1,0 +1,54 @@
+[
+  {
+    "id": "078f1358-91ac-4375-a397-f4d7170ba947",
+    "data": [
+      {
+        "text": "What are your timings?",
+        "userDefined": false
+      }
+    ],
+    "isTemplate": false,
+    "count": 0,
+    "lang": "en",
+    "updated": 0
+  },
+  {
+    "id": "1ac75826-2caa-4536-beaa-64c47736edd5",
+    "data": [
+      {
+        "text": "When do you open?",
+        "userDefined": false
+      }
+    ],
+    "isTemplate": false,
+    "count": 0,
+    "lang": "en",
+    "updated": 0
+  },
+  {
+    "id": "45aa5211-d14c-47a0-ac73-33480d01ac6a",
+    "data": [
+      {
+        "text": "Are you open on Sunday?",
+        "userDefined": false
+      }
+    ],
+    "isTemplate": false,
+    "count": 0,
+    "lang": "en",
+    "updated": 0
+  },
+  {
+    "id": "8602dc46-c991-4af1-a02c-cafb5b511ed5",
+    "data": [
+      {
+        "text": "Closing time",
+        "userDefined": false
+      }
+    ],
+    "isTemplate": false,
+    "count": 0,
+    "lang": "en",
+    "updated": 0
+  }
+]

@@ -1,0 +1,34 @@
+{
+  "description": "Restaurant assistant chatbot: table booking, menu guidance, timings, delivery and prices",
+  "language": "en",
+  "shortDescription": "Restaurant assistant chatbot",
+  "examples": "",
+  "linkToDocs": "",
+  "displayName": "ResturantBot",
+  "disableInteractionLogs": false,
+  "disableStackdriverLogs": true,
+  "defaultTimezone": "Asia/Karachi",
+  "webhook": {
+    "url": "",
+    "username": "",
+    "headers": {
+      "": ""
+    },
+    "available": false,
+    "useForDomains": false,
+    "cloudFunctionsEnabled": false,
+    "cloudFunctionsInitialized": false
+  },
+  "isPrivate": true,
+  "mlMinConfidence": 0.3,
+  "supportedLanguages": [],
+  "enableOnePlatformApi": true,
+  "onePlatformApiVersion": "v2",
+  "secondaryKey": "",
+  "analyzeQueryTextSentiment": false,
+  "enabledKnowledgeBaseNames": [],
+  "knowledgeServiceConfidenceAdjustment": 0.0,
+  "dialogBuilderMode": false,
+  "baseActionPackagesUrl": "",
+  "enableSpellCorrection": false
+}

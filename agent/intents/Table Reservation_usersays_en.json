@@ -1,0 +1,95 @@
+[
+  {
+    "id": "59a59e38-b2e5-43cf-ab0d-394110de104d",
+    "data": [
+      {
+        "text": "I want to book a table",
+        "userDefined": false
+      }
+    ],
+    "isTemplate": false,
+    "count": 0,
+    "lang": "en",
+    "updated": 0
+  },
+  {
+    "id": "5972a01b-73d3-4410-9eb5-4fb1a14980b8",
+    "data": [
+      {
+        "text": "Reserve a table for ",
+        "userDefined": false
+      },
+      {
+        "text": "4",
+        "meta": "@sys.number",
+        "alias": "guests",
+        "userDefined": true
+      }
+    ],
+    "isTemplate": false,
+    "count": 0,
+    "lang": "en",
+    "updated": 0
+  },
+  {
+    "id": "f96446ca-62c4-458b-b7ee-203170fb6fc9",
+    "data": [
+      {
+        "text": "Table for ",
+        "userDefined": false
+      },
+      {
+        "text": "2",
+        "meta": "@sys.number",
+        "alias": "guests",
+        "userDefined": true
+      },
+      {
+        "text": " ",
+        "userDefined": false
+      },
+      {
+        "text": "tomorrow at 8 pm",
+        "meta": "@sys.date-time",
+        "alias": "date-time",
+        "userDefined": true
+      }
+    ],
+    "isTemplate": false,
+    "count": 0,
+    "lang": "en",
+    "updated": 0
+  },
+  {
+    "id": "c22349b0-55d7-4492-aab1-b74b79ff56e4",
+    "data": [
+      {
+        "text": "Book a table on ",
+        "userDefined": false
+      },
+      {
+        "text": "Friday evening",
+        "meta": "@sys.date-time",
+        "alias": "date-time",
+        "userDefined": true
+      }
+    ],
+    "isTemplate": false,
+    "count": 0,
+    "lang": "en",
+    "updated": 0
+  },
+  {
+    "id": "6d09726b-7740-4680-b8c6-1b7ad7172b89",
+    "data": [
+      {
+        "text": "Book a table",
+        "userDefined": false
+      }
+    ],
+    "isTemplate": false,
+    "count": 0,
+    "lang": "en",
+    "updated": 0
+  }
+]

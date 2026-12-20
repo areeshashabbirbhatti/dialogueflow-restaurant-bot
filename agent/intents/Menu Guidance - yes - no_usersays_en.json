@@ -1,0 +1,54 @@
+[
+  {
+    "id": "9bd08976-b1c7-4189-86c8-42df3311dedc",
+    "data": [
+      {
+        "text": "No",
+        "userDefined": false
+      }
+    ],
+    "isTemplate": false,
+    "count": 0,
+    "lang": "en",
+    "updated": 0
+  },
+  {
+    "id": "8b7faed5-16c6-4904-976a-79fc46ca7b62",
+    "data": [
+      {
+        "text": "Cancel",
+        "userDefined": false
+      }
+    ],
+    "isTemplate": false,
+    "count": 0,
+    "lang": "en",
+    "updated": 0
+  },
+  {
+    "id": "78bb5bb4-5508-4034-913e-92a9a4af739d",
+    "data": [
+      {
+        "text": "Not now",
+        "userDefined": false
+      }
+    ],
+    "isTemplate": false,
+    "count": 0,
+    "lang": "en",
+    "updated": 0
+  },
+  {
+    "id": "0747f64b-60f3-4bc2-a12f-1b522b11c56c",
+    "data": [
+      {
+        "text": "I changed my mind",
+        "userDefined": false
+      }
+    ],
+    "isTemplate": false,
+    "count": 0,
+    "lang": "en",
+    "updated": 0
+  }
+]

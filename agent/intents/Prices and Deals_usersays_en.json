@@ -1,0 +1,67 @@
+[
+  {
+    "id": "ab9ff0b8-1e16-466d-8fe8-8a88d3f092b6",
+    "data": [
+      {
+        "text": "What are your prices?",
+        "userDefined": false
+      }
+    ],
+    "isTemplate": false,
+    "count": 0,
+    "lang": "en",
+    "updated": 0
+  },
+  {
+    "id": "bf0c0ee3-eed7-4a0d-82fd-56a900e6c891",
+    "data": [
+      {
+        "text": "How much is a pizza?",
+        "userDefined": false
+      }
+    ],
+    "isTemplate": false,
+    "count": 0,
+    "lang": "en",
+    "updated": 0
+  },
+  {
+    "id": "79ce43c0-3980-478e-9740-194ec0b1ce0d",
+    "data": [
+      {
+        "text": "Any deals?",
+        "userDefined": false
+      }
+    ],
+    "isTemplate": false,
+    "count": 0,
+    "lang": "en",
+    "updated": 0
+  },
+  {
+    "id": "ca4eaa6f-33ae-4964-92bf-9dc278fb2974",
+    "data": [
+      {
+        "text": "Menu price",
+        "userDefined": false
+      }
+    ],
+    "isTemplate": false,
+    "count": 0,
+    "lang": "en",
+    "updated": 0
+  },
+  {
+    "id": "098f455b-5201-4645-bb16-9bbdb2447e2f",
+    "data": [
+      {
+        "text": "Kitni price hai?",
+        "userDefined": false
+      }
+    ],
+    "isTemplate": false,
+    "count": 0,
+    "lang": "en",
+    "updated": 0
+  }
+]

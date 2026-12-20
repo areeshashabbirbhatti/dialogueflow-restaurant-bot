@@ -1,0 +1,42 @@
+{
+  "id": "1601546d-811f-44a2-bafd-c09ce554b87a",
+  "parentId": "1860fbf3-2057-4c08-bb11-fa2d5772949f",
+  "rootParentId": "0ce95d0d-5980-4d88-97dd-c23409df3cef",
+  "name": "Menu Guidance - yes - no",
+  "auto": true,
+  "contexts": [],
+  "responses": [
+    {
+      "resetContexts": false,
+      "action": "",
+      "affectedContexts": [
+        {
+          "name": "tablereservation-followup",
+          "lifespan": 0
+        }
+      ],
+      "parameters": [],
+      "messages": [
+        {
+          "type": "0",
+          "title": "",
+          "textToSpeech": "",
+          "lang": "en",
+          "speech": [
+            "No problem, I won\u0027t continue with the booking. Can I help with anything else?"
+          ],
+          "condition": ""
+        }
+      ],
+      "speech": []
+    }
+  ],
+  "priority": 500000,
+  "webhookUsed": false,
+  "webhookForSlotFilling": false,
+  "fallbackIntent": false,
+  "events": [],
+  "conditionalResponses": [],
+  "condition": "",
+  "conditionalFollowupEvents": []
+}

@@ -1,0 +1,9 @@
+{
+  "id": "6f30b577-80dd-4550-add0-0c07d554e792",
+  "name": "cuisine",
+  "isOverridable": true,
+  "isEnum": false,
+  "isRegexp": false,
+  "automatedExpansion": false,
+  "allowFuzzyExtraction": false
+}
