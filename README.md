@@ -103,4 +103,4 @@ dialogflow-restaurant-bot/
 
 ## Author
 
-**Areesha**, Software Engineering student (ADP), Minhaj University Lahore. Aspiring Software Quality Assurance engineer.
+**Areesha**, Software Engineering student, Minhaj University Lahore. Aspiring Software Quality Assurance engineer.
